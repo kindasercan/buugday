@@ -1,0 +1,6 @@
+{
+  "name": "buugday",
+  "description": "Yüklenen PDF veya Word belgelerini Kindle benzeri modern bir e-kitap arayüzüne dönüştüren ve çevrimdışı okuma keyfi sunan okuyucu uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
